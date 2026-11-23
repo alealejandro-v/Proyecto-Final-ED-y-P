@@ -1,3 +1,7 @@
 ﻿*.exe
 *.o
 *.out
+*.txt
+puzzle8
+pruebas
+build/
